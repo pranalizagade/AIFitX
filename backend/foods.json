@@ -1,0 +1,1802 @@
+[
+  {
+    "name": "Brown Rice + Dal",
+    "calories": 234,
+    "protein": 33,
+    "goal": "maintain"
+  },
+  {
+    "name": "Fish Curry",
+    "calories": 513,
+    "protein": 8,
+    "goal": "maintain"
+  },
+  {
+    "name": "Chapati Sabzi",
+    "calories": 523,
+    "protein": 21,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Peanut Butter Sandwich",
+    "calories": 591,
+    "protein": 16,
+    "goal": "maintain"
+  },
+  {
+    "name": "Veg Biryani",
+    "calories": 513,
+    "protein": 30,
+    "goal": "muscle"
+  },
+  {
+    "name": "Vegetable Pulao",
+    "calories": 366,
+    "protein": 14,
+    "goal": "maintain"
+  },
+  {
+    "name": "Chapati Sabzi",
+    "calories": 577,
+    "protein": 10,
+    "goal": "muscle"
+  },
+  {
+    "name": "Palak Paneer",
+    "calories": 316,
+    "protein": 10,
+    "goal": "maintain"
+  },
+  {
+    "name": "Banana Smoothie",
+    "calories": 538,
+    "protein": 38,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Sprouts Salad",
+    "calories": 326,
+    "protein": 19,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Tofu Stir Fry",
+    "calories": 368,
+    "protein": 7,
+    "goal": "muscle"
+  },
+  {
+    "name": "Tofu Stir Fry",
+    "calories": 583,
+    "protein": 39,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Sprouts Salad",
+    "calories": 312,
+    "protein": 22,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Palak Paneer",
+    "calories": 244,
+    "protein": 33,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Chicken Biryani",
+    "calories": 530,
+    "protein": 21,
+    "goal": "maintain"
+  },
+  {
+    "name": "Banana Smoothie",
+    "calories": 423,
+    "protein": 15,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Poha",
+    "calories": 594,
+    "protein": 40,
+    "goal": "maintain"
+  },
+  {
+    "name": "Tofu Stir Fry",
+    "calories": 504,
+    "protein": 5,
+    "goal": "maintain"
+  },
+  {
+    "name": "Grilled Chicken",
+    "calories": 459,
+    "protein": 40,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Egg Omelette",
+    "calories": 442,
+    "protein": 26,
+    "goal": "maintain"
+  },
+  {
+    "name": "Dal Tadka",
+    "calories": 459,
+    "protein": 22,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Dosa",
+    "calories": 398,
+    "protein": 34,
+    "goal": "maintain"
+  },
+  {
+    "name": "Oats with Milk",
+    "calories": 518,
+    "protein": 20,
+    "goal": "muscle"
+  },
+  {
+    "name": "Chicken Biryani",
+    "calories": 378,
+    "protein": 12,
+    "goal": "muscle"
+  },
+  {
+    "name": "Masala Dosa",
+    "calories": 407,
+    "protein": 27,
+    "goal": "maintain"
+  },
+  {
+    "name": "Mix Veg Curry",
+    "calories": 401,
+    "protein": 31,
+    "goal": "maintain"
+  },
+  {
+    "name": "Poha",
+    "calories": 167,
+    "protein": 17,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Boiled Eggs",
+    "calories": 485,
+    "protein": 20,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Egg Omelette",
+    "calories": 233,
+    "protein": 37,
+    "goal": "muscle"
+  },
+  {
+    "name": "Poha",
+    "calories": 438,
+    "protein": 19,
+    "goal": "muscle"
+  },
+  {
+    "name": "Poha",
+    "calories": 599,
+    "protein": 5,
+    "goal": "muscle"
+  },
+  {
+    "name": "Sprouts Salad",
+    "calories": 175,
+    "protein": 13,
+    "goal": "maintain"
+  },
+  {
+    "name": "Rajma Chawal",
+    "calories": 402,
+    "protein": 20,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Oats with Milk",
+    "calories": 455,
+    "protein": 14,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Peanut Butter Sandwich",
+    "calories": 540,
+    "protein": 34,
+    "goal": "muscle"
+  },
+  {
+    "name": "Boiled Eggs",
+    "calories": 454,
+    "protein": 8,
+    "goal": "muscle"
+  },
+  {
+    "name": "Grilled Chicken",
+    "calories": 558,
+    "protein": 7,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Fish Curry",
+    "calories": 437,
+    "protein": 38,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Dal Tadka",
+    "calories": 367,
+    "protein": 14,
+    "goal": "muscle"
+  },
+  {
+    "name": "Rajma Chawal",
+    "calories": 406,
+    "protein": 6,
+    "goal": "muscle"
+  },
+  {
+    "name": "Grilled Chicken",
+    "calories": 430,
+    "protein": 17,
+    "goal": "muscle"
+  },
+  {
+    "name": "Fruit Salad",
+    "calories": 591,
+    "protein": 31,
+    "goal": "maintain"
+  },
+  {
+    "name": "Mix Veg Curry",
+    "calories": 236,
+    "protein": 27,
+    "goal": "maintain"
+  },
+  {
+    "name": "Banana Smoothie",
+    "calories": 280,
+    "protein": 12,
+    "goal": "muscle"
+  },
+  {
+    "name": "Aloo Paratha",
+    "calories": 542,
+    "protein": 27,
+    "goal": "muscle"
+  },
+  {
+    "name": "Tofu Stir Fry",
+    "calories": 459,
+    "protein": 23,
+    "goal": "muscle"
+  },
+  {
+    "name": "Vegetable Pulao",
+    "calories": 539,
+    "protein": 25,
+    "goal": "muscle"
+  },
+  {
+    "name": "Idli Sambar",
+    "calories": 512,
+    "protein": 33,
+    "goal": "maintain"
+  },
+  {
+    "name": "Sprouts Salad",
+    "calories": 317,
+    "protein": 21,
+    "goal": "muscle"
+  },
+  {
+    "name": "Chicken Biryani",
+    "calories": 335,
+    "protein": 15,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Fish Curry",
+    "calories": 474,
+    "protein": 7,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Quinoa Salad",
+    "calories": 193,
+    "protein": 25,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Veg Biryani",
+    "calories": 330,
+    "protein": 40,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Dosa",
+    "calories": 530,
+    "protein": 20,
+    "goal": "muscle"
+  },
+  {
+    "name": "Fruit Salad",
+    "calories": 402,
+    "protein": 9,
+    "goal": "maintain"
+  },
+  {
+    "name": "Sprouts Salad",
+    "calories": 473,
+    "protein": 38,
+    "goal": "muscle"
+  },
+  {
+    "name": "Idli Sambar",
+    "calories": 541,
+    "protein": 24,
+    "goal": "maintain"
+  },
+  {
+    "name": "Boiled Eggs",
+    "calories": 179,
+    "protein": 26,
+    "goal": "maintain"
+  },
+  {
+    "name": "Tofu Stir Fry",
+    "calories": 309,
+    "protein": 18,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Dal Tadka",
+    "calories": 151,
+    "protein": 6,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Aloo Paratha",
+    "calories": 520,
+    "protein": 16,
+    "goal": "muscle"
+  },
+  {
+    "name": "Fruit Salad",
+    "calories": 509,
+    "protein": 18,
+    "goal": "maintain"
+  },
+  {
+    "name": "Banana Smoothie",
+    "calories": 335,
+    "protein": 37,
+    "goal": "maintain"
+  },
+  {
+    "name": "Banana Smoothie",
+    "calories": 173,
+    "protein": 25,
+    "goal": "muscle"
+  },
+  {
+    "name": "Brown Rice + Dal",
+    "calories": 340,
+    "protein": 34,
+    "goal": "maintain"
+  },
+  {
+    "name": "Oats with Milk",
+    "calories": 528,
+    "protein": 31,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Idli Sambar",
+    "calories": 206,
+    "protein": 18,
+    "goal": "muscle"
+  },
+  {
+    "name": "Chicken Curry",
+    "calories": 277,
+    "protein": 25,
+    "goal": "muscle"
+  },
+  {
+    "name": "Quinoa Salad",
+    "calories": 535,
+    "protein": 37,
+    "goal": "maintain"
+  },
+  {
+    "name": "Upma",
+    "calories": 345,
+    "protein": 15,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Oats with Milk",
+    "calories": 199,
+    "protein": 16,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Sprouts Salad",
+    "calories": 327,
+    "protein": 33,
+    "goal": "maintain"
+  },
+  {
+    "name": "Chole Bhature",
+    "calories": 310,
+    "protein": 25,
+    "goal": "muscle"
+  },
+  {
+    "name": "Tofu Stir Fry",
+    "calories": 232,
+    "protein": 14,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Fruit Salad",
+    "calories": 502,
+    "protein": 29,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Mix Veg Curry",
+    "calories": 375,
+    "protein": 12,
+    "goal": "muscle"
+  },
+  {
+    "name": "Chapati Sabzi",
+    "calories": 171,
+    "protein": 6,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Sprouts Salad",
+    "calories": 190,
+    "protein": 36,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Upma",
+    "calories": 234,
+    "protein": 14,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Palak Paneer",
+    "calories": 522,
+    "protein": 22,
+    "goal": "muscle"
+  },
+  {
+    "name": "Quinoa Salad",
+    "calories": 186,
+    "protein": 8,
+    "goal": "muscle"
+  },
+  {
+    "name": "Egg Omelette",
+    "calories": 482,
+    "protein": 23,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Upma",
+    "calories": 319,
+    "protein": 14,
+    "goal": "maintain"
+  },
+  {
+    "name": "Brown Rice + Dal",
+    "calories": 391,
+    "protein": 20,
+    "goal": "maintain"
+  },
+  {
+    "name": "Tofu Stir Fry",
+    "calories": 282,
+    "protein": 40,
+    "goal": "maintain"
+  },
+  {
+    "name": "Banana Smoothie",
+    "calories": 390,
+    "protein": 8,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Quinoa Salad",
+    "calories": 421,
+    "protein": 35,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Upma",
+    "calories": 277,
+    "protein": 11,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Palak Paneer",
+    "calories": 226,
+    "protein": 9,
+    "goal": "maintain"
+  },
+  {
+    "name": "Brown Rice + Dal",
+    "calories": 262,
+    "protein": 20,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Vegetable Pulao",
+    "calories": 439,
+    "protein": 27,
+    "goal": "maintain"
+  },
+  {
+    "name": "Fruit Salad",
+    "calories": 286,
+    "protein": 15,
+    "goal": "muscle"
+  },
+  {
+    "name": "Quinoa Salad",
+    "calories": 330,
+    "protein": 31,
+    "goal": "muscle"
+  },
+  {
+    "name": "Egg Omelette",
+    "calories": 556,
+    "protein": 23,
+    "goal": "muscle"
+  },
+  {
+    "name": "Masala Dosa",
+    "calories": 460,
+    "protein": 7,
+    "goal": "muscle"
+  },
+  {
+    "name": "Aloo Paratha",
+    "calories": 584,
+    "protein": 21,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Paneer Bhurji",
+    "calories": 436,
+    "protein": 23,
+    "goal": "muscle"
+  },
+  {
+    "name": "Paneer Tikka",
+    "calories": 389,
+    "protein": 15,
+    "goal": "maintain"
+  },
+  {
+    "name": "Brown Rice + Dal",
+    "calories": 495,
+    "protein": 30,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Chicken Biryani",
+    "calories": 404,
+    "protein": 18,
+    "goal": "maintain"
+  },
+  {
+    "name": "Chicken Biryani",
+    "calories": 496,
+    "protein": 10,
+    "goal": "maintain"
+  },
+  {
+    "name": "Palak Paneer",
+    "calories": 456,
+    "protein": 40,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Grilled Chicken",
+    "calories": 481,
+    "protein": 29,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Chapati Sabzi",
+    "calories": 352,
+    "protein": 32,
+    "goal": "muscle"
+  },
+  {
+    "name": "Oats with Milk",
+    "calories": 249,
+    "protein": 24,
+    "goal": "muscle"
+  },
+  {
+    "name": "Paneer Bhurji",
+    "calories": 281,
+    "protein": 21,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Poha",
+    "calories": 346,
+    "protein": 13,
+    "goal": "maintain"
+  },
+  {
+    "name": "Peanut Butter Sandwich",
+    "calories": 596,
+    "protein": 37,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Palak Paneer",
+    "calories": 181,
+    "protein": 35,
+    "goal": "maintain"
+  },
+  {
+    "name": "Dal Tadka",
+    "calories": 171,
+    "protein": 15,
+    "goal": "maintain"
+  },
+  {
+    "name": "Paneer Tikka",
+    "calories": 474,
+    "protein": 25,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Masala Dosa",
+    "calories": 313,
+    "protein": 40,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Egg Omelette",
+    "calories": 578,
+    "protein": 19,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Masala Dosa",
+    "calories": 460,
+    "protein": 37,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Poha",
+    "calories": 174,
+    "protein": 6,
+    "goal": "maintain"
+  },
+  {
+    "name": "Paneer Bhurji",
+    "calories": 271,
+    "protein": 9,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Grilled Chicken",
+    "calories": 546,
+    "protein": 8,
+    "goal": "maintain"
+  },
+  {
+    "name": "Paneer Bhurji",
+    "calories": 316,
+    "protein": 13,
+    "goal": "muscle"
+  },
+  {
+    "name": "Veg Biryani",
+    "calories": 184,
+    "protein": 5,
+    "goal": "muscle"
+  },
+  {
+    "name": "Fish Curry",
+    "calories": 232,
+    "protein": 9,
+    "goal": "muscle"
+  },
+  {
+    "name": "Sprouts Salad",
+    "calories": 330,
+    "protein": 10,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Paneer Bhurji",
+    "calories": 193,
+    "protein": 29,
+    "goal": "maintain"
+  },
+  {
+    "name": "Boiled Eggs",
+    "calories": 389,
+    "protein": 17,
+    "goal": "maintain"
+  },
+  {
+    "name": "Dal Tadka",
+    "calories": 198,
+    "protein": 28,
+    "goal": "muscle"
+  },
+  {
+    "name": "Poha",
+    "calories": 372,
+    "protein": 5,
+    "goal": "muscle"
+  },
+  {
+    "name": "Peanut Butter Sandwich",
+    "calories": 353,
+    "protein": 30,
+    "goal": "maintain"
+  },
+  {
+    "name": "Veg Biryani",
+    "calories": 296,
+    "protein": 34,
+    "goal": "muscle"
+  },
+  {
+    "name": "Palak Paneer",
+    "calories": 293,
+    "protein": 19,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Masala Dosa",
+    "calories": 423,
+    "protein": 16,
+    "goal": "maintain"
+  },
+  {
+    "name": "Boiled Eggs",
+    "calories": 361,
+    "protein": 17,
+    "goal": "muscle"
+  },
+  {
+    "name": "Dal Tadka",
+    "calories": 424,
+    "protein": 39,
+    "goal": "maintain"
+  },
+  {
+    "name": "Oats with Milk",
+    "calories": 528,
+    "protein": 18,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Masala Dosa",
+    "calories": 250,
+    "protein": 15,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Fish Curry",
+    "calories": 460,
+    "protein": 15,
+    "goal": "maintain"
+  },
+  {
+    "name": "Oats with Milk",
+    "calories": 537,
+    "protein": 21,
+    "goal": "muscle"
+  },
+  {
+    "name": "Chicken Curry",
+    "calories": 434,
+    "protein": 34,
+    "goal": "muscle"
+  },
+  {
+    "name": "Brown Rice + Dal",
+    "calories": 474,
+    "protein": 38,
+    "goal": "muscle"
+  },
+  {
+    "name": "Boiled Eggs",
+    "calories": 593,
+    "protein": 27,
+    "goal": "maintain"
+  },
+  {
+    "name": "Peanut Butter Sandwich",
+    "calories": 442,
+    "protein": 22,
+    "goal": "muscle"
+  },
+  {
+    "name": "Fruit Salad",
+    "calories": 421,
+    "protein": 10,
+    "goal": "muscle"
+  },
+  {
+    "name": "Chicken Biryani",
+    "calories": 261,
+    "protein": 21,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Dosa",
+    "calories": 272,
+    "protein": 6,
+    "goal": "muscle"
+  },
+  {
+    "name": "Aloo Paratha",
+    "calories": 502,
+    "protein": 5,
+    "goal": "muscle"
+  },
+  {
+    "name": "Quinoa Salad",
+    "calories": 281,
+    "protein": 26,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Masala Dosa",
+    "calories": 479,
+    "protein": 10,
+    "goal": "maintain"
+  },
+  {
+    "name": "Peanut Butter Sandwich",
+    "calories": 230,
+    "protein": 8,
+    "goal": "maintain"
+  },
+  {
+    "name": "Poha",
+    "calories": 424,
+    "protein": 17,
+    "goal": "maintain"
+  },
+  {
+    "name": "Idli Sambar",
+    "calories": 509,
+    "protein": 21,
+    "goal": "muscle"
+  },
+  {
+    "name": "Upma",
+    "calories": 546,
+    "protein": 18,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Boiled Eggs",
+    "calories": 445,
+    "protein": 9,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Chapati Sabzi",
+    "calories": 353,
+    "protein": 20,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Dosa",
+    "calories": 471,
+    "protein": 32,
+    "goal": "muscle"
+  },
+  {
+    "name": "Rajma Chawal",
+    "calories": 557,
+    "protein": 25,
+    "goal": "muscle"
+  },
+  {
+    "name": "Chicken Curry",
+    "calories": 520,
+    "protein": 26,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Dosa",
+    "calories": 365,
+    "protein": 6,
+    "goal": "muscle"
+  },
+  {
+    "name": "Egg Omelette",
+    "calories": 457,
+    "protein": 6,
+    "goal": "muscle"
+  },
+  {
+    "name": "Banana Smoothie",
+    "calories": 376,
+    "protein": 31,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Fish Curry",
+    "calories": 523,
+    "protein": 24,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Rajma Chawal",
+    "calories": 376,
+    "protein": 24,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Upma",
+    "calories": 226,
+    "protein": 27,
+    "goal": "muscle"
+  },
+  {
+    "name": "Idli Sambar",
+    "calories": 471,
+    "protein": 11,
+    "goal": "muscle"
+  },
+  {
+    "name": "Quinoa Salad",
+    "calories": 302,
+    "protein": 6,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Chole Bhature",
+    "calories": 184,
+    "protein": 10,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Masala Dosa",
+    "calories": 387,
+    "protein": 14,
+    "goal": "muscle"
+  },
+  {
+    "name": "Peanut Butter Sandwich",
+    "calories": 187,
+    "protein": 6,
+    "goal": "maintain"
+  },
+  {
+    "name": "Oats with Milk",
+    "calories": 215,
+    "protein": 13,
+    "goal": "muscle"
+  },
+  {
+    "name": "Chole Bhature",
+    "calories": 252,
+    "protein": 28,
+    "goal": "maintain"
+  },
+  {
+    "name": "Dosa",
+    "calories": 417,
+    "protein": 9,
+    "goal": "muscle"
+  },
+  {
+    "name": "Rajma Chawal",
+    "calories": 574,
+    "protein": 23,
+    "goal": "maintain"
+  },
+  {
+    "name": "Fish Curry",
+    "calories": 371,
+    "protein": 16,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Masala Dosa",
+    "calories": 335,
+    "protein": 12,
+    "goal": "maintain"
+  },
+  {
+    "name": "Fish Curry",
+    "calories": 238,
+    "protein": 8,
+    "goal": "muscle"
+  },
+  {
+    "name": "Paneer Bhurji",
+    "calories": 170,
+    "protein": 40,
+    "goal": "muscle"
+  },
+  {
+    "name": "Grilled Chicken",
+    "calories": 570,
+    "protein": 5,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Masala Dosa",
+    "calories": 332,
+    "protein": 36,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Veg Biryani",
+    "calories": 301,
+    "protein": 40,
+    "goal": "muscle"
+  },
+  {
+    "name": "Aloo Paratha",
+    "calories": 296,
+    "protein": 5,
+    "goal": "maintain"
+  },
+  {
+    "name": "Idli Sambar",
+    "calories": 210,
+    "protein": 31,
+    "goal": "maintain"
+  },
+  {
+    "name": "Fish Curry",
+    "calories": 566,
+    "protein": 23,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Sprouts Salad",
+    "calories": 465,
+    "protein": 40,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Veg Biryani",
+    "calories": 357,
+    "protein": 40,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Veg Biryani",
+    "calories": 285,
+    "protein": 13,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Chole Bhature",
+    "calories": 296,
+    "protein": 17,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Chicken Curry",
+    "calories": 186,
+    "protein": 24,
+    "goal": "muscle"
+  },
+  {
+    "name": "Aloo Paratha",
+    "calories": 464,
+    "protein": 20,
+    "goal": "maintain"
+  },
+  {
+    "name": "Peanut Butter Sandwich",
+    "calories": 465,
+    "protein": 23,
+    "goal": "muscle"
+  },
+  {
+    "name": "Grilled Chicken",
+    "calories": 443,
+    "protein": 23,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Dal Tadka",
+    "calories": 336,
+    "protein": 23,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Upma",
+    "calories": 444,
+    "protein": 11,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Poha",
+    "calories": 574,
+    "protein": 31,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Egg Omelette",
+    "calories": 571,
+    "protein": 37,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Masala Dosa",
+    "calories": 421,
+    "protein": 19,
+    "goal": "muscle"
+  },
+  {
+    "name": "Idli Sambar",
+    "calories": 162,
+    "protein": 26,
+    "goal": "muscle"
+  },
+  {
+    "name": "Aloo Paratha",
+    "calories": 177,
+    "protein": 27,
+    "goal": "muscle"
+  },
+  {
+    "name": "Fish Curry",
+    "calories": 441,
+    "protein": 25,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Vegetable Pulao",
+    "calories": 429,
+    "protein": 28,
+    "goal": "maintain"
+  },
+  {
+    "name": "Chapati Sabzi",
+    "calories": 510,
+    "protein": 6,
+    "goal": "maintain"
+  },
+  {
+    "name": "Palak Paneer",
+    "calories": 316,
+    "protein": 25,
+    "goal": "muscle"
+  },
+  {
+    "name": "Brown Rice + Dal",
+    "calories": 401,
+    "protein": 16,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Poha",
+    "calories": 592,
+    "protein": 6,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Chicken Biryani",
+    "calories": 495,
+    "protein": 26,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Fruit Salad",
+    "calories": 464,
+    "protein": 36,
+    "goal": "muscle"
+  },
+  {
+    "name": "Chole Bhature",
+    "calories": 168,
+    "protein": 36,
+    "goal": "muscle"
+  },
+  {
+    "name": "Paneer Bhurji",
+    "calories": 280,
+    "protein": 29,
+    "goal": "maintain"
+  },
+  {
+    "name": "Boiled Eggs",
+    "calories": 449,
+    "protein": 31,
+    "goal": "maintain"
+  },
+  {
+    "name": "Vegetable Pulao",
+    "calories": 357,
+    "protein": 32,
+    "goal": "maintain"
+  },
+  {
+    "name": "Paneer Bhurji",
+    "calories": 514,
+    "protein": 32,
+    "goal": "maintain"
+  },
+  {
+    "name": "Boiled Eggs",
+    "calories": 374,
+    "protein": 18,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Mix Veg Curry",
+    "calories": 549,
+    "protein": 29,
+    "goal": "muscle"
+  },
+  {
+    "name": "Veg Biryani",
+    "calories": 488,
+    "protein": 27,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Aloo Paratha",
+    "calories": 326,
+    "protein": 35,
+    "goal": "muscle"
+  },
+  {
+    "name": "Fruit Salad",
+    "calories": 382,
+    "protein": 18,
+    "goal": "muscle"
+  },
+  {
+    "name": "Dosa",
+    "calories": 465,
+    "protein": 26,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Poha",
+    "calories": 576,
+    "protein": 13,
+    "goal": "maintain"
+  },
+  {
+    "name": "Brown Rice + Dal",
+    "calories": 308,
+    "protein": 31,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Chicken Curry",
+    "calories": 301,
+    "protein": 14,
+    "goal": "muscle"
+  },
+  {
+    "name": "Banana Smoothie",
+    "calories": 257,
+    "protein": 16,
+    "goal": "muscle"
+  },
+  {
+    "name": "Egg Omelette",
+    "calories": 225,
+    "protein": 18,
+    "goal": "muscle"
+  },
+  {
+    "name": "Quinoa Salad",
+    "calories": 332,
+    "protein": 30,
+    "goal": "maintain"
+  },
+  {
+    "name": "Idli Sambar",
+    "calories": 290,
+    "protein": 15,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Dal Tadka",
+    "calories": 390,
+    "protein": 28,
+    "goal": "maintain"
+  },
+  {
+    "name": "Chole Bhature",
+    "calories": 257,
+    "protein": 37,
+    "goal": "muscle"
+  },
+  {
+    "name": "Aloo Paratha",
+    "calories": 217,
+    "protein": 21,
+    "goal": "maintain"
+  },
+  {
+    "name": "Palak Paneer",
+    "calories": 199,
+    "protein": 18,
+    "goal": "muscle"
+  },
+  {
+    "name": "Chapati Sabzi",
+    "calories": 553,
+    "protein": 20,
+    "goal": "muscle"
+  },
+  {
+    "name": "Veg Biryani",
+    "calories": 264,
+    "protein": 10,
+    "goal": "muscle"
+  },
+  {
+    "name": "Tofu Stir Fry",
+    "calories": 238,
+    "protein": 8,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Paneer Bhurji",
+    "calories": 151,
+    "protein": 18,
+    "goal": "muscle"
+  },
+  {
+    "name": "Fruit Salad",
+    "calories": 568,
+    "protein": 7,
+    "goal": "muscle"
+  },
+  {
+    "name": "Quinoa Salad",
+    "calories": 565,
+    "protein": 25,
+    "goal": "maintain"
+  },
+  {
+    "name": "Dal Tadka",
+    "calories": 490,
+    "protein": 23,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Tofu Stir Fry",
+    "calories": 587,
+    "protein": 19,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Banana Smoothie",
+    "calories": 464,
+    "protein": 40,
+    "goal": "maintain"
+  },
+  {
+    "name": "Rajma Chawal",
+    "calories": 324,
+    "protein": 31,
+    "goal": "maintain"
+  },
+  {
+    "name": "Oats with Milk",
+    "calories": 223,
+    "protein": 28,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Tofu Stir Fry",
+    "calories": 481,
+    "protein": 18,
+    "goal": "maintain"
+  },
+  {
+    "name": "Chicken Curry",
+    "calories": 371,
+    "protein": 28,
+    "goal": "muscle"
+  },
+  {
+    "name": "Palak Paneer",
+    "calories": 188,
+    "protein": 38,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Rajma Chawal",
+    "calories": 408,
+    "protein": 13,
+    "goal": "muscle"
+  },
+  {
+    "name": "Oats with Milk",
+    "calories": 498,
+    "protein": 21,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Poha",
+    "calories": 528,
+    "protein": 30,
+    "goal": "maintain"
+  },
+  {
+    "name": "Tofu Stir Fry",
+    "calories": 415,
+    "protein": 33,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Fish Curry",
+    "calories": 243,
+    "protein": 21,
+    "goal": "muscle"
+  },
+  {
+    "name": "Chicken Biryani",
+    "calories": 455,
+    "protein": 29,
+    "goal": "muscle"
+  },
+  {
+    "name": "Chicken Curry",
+    "calories": 289,
+    "protein": 32,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Quinoa Salad",
+    "calories": 589,
+    "protein": 27,
+    "goal": "muscle"
+  },
+  {
+    "name": "Chapati Sabzi",
+    "calories": 243,
+    "protein": 18,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Fruit Salad",
+    "calories": 200,
+    "protein": 14,
+    "goal": "maintain"
+  },
+  {
+    "name": "Brown Rice + Dal",
+    "calories": 287,
+    "protein": 36,
+    "goal": "muscle"
+  },
+  {
+    "name": "Rajma Chawal",
+    "calories": 347,
+    "protein": 6,
+    "goal": "muscle"
+  },
+  {
+    "name": "Chicken Biryani",
+    "calories": 171,
+    "protein": 29,
+    "goal": "maintain"
+  },
+  {
+    "name": "Chole Bhature",
+    "calories": 298,
+    "protein": 30,
+    "goal": "maintain"
+  },
+  {
+    "name": "Paneer Bhurji",
+    "calories": 465,
+    "protein": 8,
+    "goal": "maintain"
+  },
+  {
+    "name": "Poha",
+    "calories": 150,
+    "protein": 20,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Vegetable Pulao",
+    "calories": 515,
+    "protein": 20,
+    "goal": "muscle"
+  },
+  {
+    "name": "Egg Omelette",
+    "calories": 587,
+    "protein": 14,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Vegetable Pulao",
+    "calories": 340,
+    "protein": 9,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Mix Veg Curry",
+    "calories": 287,
+    "protein": 14,
+    "goal": "muscle"
+  },
+  {
+    "name": "Dal Tadka",
+    "calories": 259,
+    "protein": 12,
+    "goal": "maintain"
+  },
+  {
+    "name": "Vegetable Pulao",
+    "calories": 453,
+    "protein": 29,
+    "goal": "maintain"
+  },
+  {
+    "name": "Dal Tadka",
+    "calories": 266,
+    "protein": 35,
+    "goal": "maintain"
+  },
+  {
+    "name": "Aloo Paratha",
+    "calories": 188,
+    "protein": 15,
+    "goal": "maintain"
+  },
+  {
+    "name": "Sprouts Salad",
+    "calories": 436,
+    "protein": 37,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Grilled Chicken",
+    "calories": 408,
+    "protein": 15,
+    "goal": "maintain"
+  },
+  {
+    "name": "Upma",
+    "calories": 521,
+    "protein": 36,
+    "goal": "maintain"
+  },
+  {
+    "name": "Banana Smoothie",
+    "calories": 593,
+    "protein": 5,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Rajma Chawal",
+    "calories": 421,
+    "protein": 40,
+    "goal": "maintain"
+  },
+  {
+    "name": "Vegetable Pulao",
+    "calories": 161,
+    "protein": 5,
+    "goal": "muscle"
+  },
+  {
+    "name": "Tofu Stir Fry",
+    "calories": 469,
+    "protein": 38,
+    "goal": "maintain"
+  },
+  {
+    "name": "Paneer Tikka",
+    "calories": 261,
+    "protein": 15,
+    "goal": "muscle"
+  },
+  {
+    "name": "Paneer Bhurji",
+    "calories": 506,
+    "protein": 38,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Veg Biryani",
+    "calories": 389,
+    "protein": 29,
+    "goal": "maintain"
+  },
+  {
+    "name": "Masala Dosa",
+    "calories": 233,
+    "protein": 26,
+    "goal": "maintain"
+  },
+  {
+    "name": "Idli Sambar",
+    "calories": 176,
+    "protein": 36,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Aloo Paratha",
+    "calories": 443,
+    "protein": 20,
+    "goal": "maintain"
+  },
+  {
+    "name": "Veg Biryani",
+    "calories": 471,
+    "protein": 32,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Oats with Milk",
+    "calories": 165,
+    "protein": 21,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Fish Curry",
+    "calories": 428,
+    "protein": 39,
+    "goal": "maintain"
+  },
+  {
+    "name": "Dosa",
+    "calories": 598,
+    "protein": 13,
+    "goal": "maintain"
+  },
+  {
+    "name": "Fish Curry",
+    "calories": 365,
+    "protein": 14,
+    "goal": "muscle"
+  },
+  {
+    "name": "Grilled Chicken",
+    "calories": 435,
+    "protein": 37,
+    "goal": "maintain"
+  },
+  {
+    "name": "Dal Tadka",
+    "calories": 530,
+    "protein": 35,
+    "goal": "muscle"
+  },
+  {
+    "name": "Chicken Curry",
+    "calories": 568,
+    "protein": 35,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Boiled Eggs",
+    "calories": 439,
+    "protein": 39,
+    "goal": "muscle"
+  },
+  {
+    "name": "Fish Curry",
+    "calories": 202,
+    "protein": 23,
+    "goal": "maintain"
+  },
+  {
+    "name": "Rajma Chawal",
+    "calories": 349,
+    "protein": 12,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Masala Dosa",
+    "calories": 518,
+    "protein": 28,
+    "goal": "maintain"
+  },
+  {
+    "name": "Fish Curry",
+    "calories": 495,
+    "protein": 40,
+    "goal": "maintain"
+  },
+  {
+    "name": "Vegetable Pulao",
+    "calories": 209,
+    "protein": 40,
+    "goal": "maintain"
+  },
+  {
+    "name": "Paneer Tikka",
+    "calories": 522,
+    "protein": 10,
+    "goal": "maintain"
+  },
+  {
+    "name": "Oats with Milk",
+    "calories": 344,
+    "protein": 8,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Fruit Salad",
+    "calories": 572,
+    "protein": 6,
+    "goal": "muscle"
+  },
+  {
+    "name": "Aloo Paratha",
+    "calories": 233,
+    "protein": 37,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Chapati Sabzi",
+    "calories": 276,
+    "protein": 5,
+    "goal": "maintain"
+  },
+  {
+    "name": "Idli Sambar",
+    "calories": 502,
+    "protein": 32,
+    "goal": "maintain"
+  },
+  {
+    "name": "Poha",
+    "calories": 464,
+    "protein": 7,
+    "goal": "maintain"
+  },
+  {
+    "name": "Chole Bhature",
+    "calories": 232,
+    "protein": 34,
+    "goal": "muscle"
+  },
+  {
+    "name": "Quinoa Salad",
+    "calories": 243,
+    "protein": 7,
+    "goal": "weight loss"
+  },
+  {
+    "name": "Boiled Eggs",
+    "calories": 303,
+    "protein": 39,
+    "goal": "maintain"
+  },
+  {
+    "name": "Dal Tadka",
+    "calories": 298,
+    "protein": 8,
+    "goal": "muscle"
+  }
+]
